@@ -1,0 +1,6 @@
+{
+  "name": "AIML Labs Private Limited",
+  "description": "Applied AI research, data science, and production-grade intelligent systems engineered by AIML Labs Private Limited.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
